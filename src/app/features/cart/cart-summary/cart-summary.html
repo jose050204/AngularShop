@@ -1,0 +1,11 @@
+<form class="cart-summary" (submit)="$event.preventDefault()">
+    <p class="cart-summary__text">7 productos seleccionados</p>
+    <p class="cart-summary__total">Precio total 33€ (con IVA)</p>
+
+    <div class="cart-summary__field">
+        <label for="email">Email</label>
+        <input class="cart-summary__input" id="email" type="email" placeholder="nombre@gmail.com">
+    </div>
+
+    <button class="button button--black cart-summary__button" type="submit">Comprar</button>
+</form>
