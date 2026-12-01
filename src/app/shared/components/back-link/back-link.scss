@@ -1,0 +1,12 @@
+@use '../../../../styles/abstracts' as *;
+
+:host {
+    display: block;
+}
+
+.back-link {
+    display:inline-flex;
+    align-items: center;
+    gap: $space-12;
+    color: $color-blue;
+}
