@@ -9,6 +9,12 @@
 
     <p class="product-card__price">{{ product().price }}€ (con IVA)</p>
     
-    <button class="button button--brown product-card__button" type="button">Añadir a la cesta</button>
+    <button 
+    class="button button--brown product-card__button" 
+    type="button"
+    (click)="addToCart()"
+    >
+        Añadir a la cesta
+    </button>
 </article>
 
