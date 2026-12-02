@@ -1,0 +1,48 @@
+@use '../../../../styles/abstracts' as *;
+
+:host {
+    display: block;
+}
+
+.cart-item {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-16;
+}
+
+.cart-item__media {
+    display: flex;
+    justify-content: center;
+    flex-shrink: 0;
+    width: rem(130);
+    height: rem(150);
+    border: $border-width-1 solid $color-brown;
+    border-radius: $border-radius-4;
+}
+
+.cart-item__image {
+    height: 100%;
+    width: auto;
+}
+
+.cart-item__info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-16;
+    flex: 1;
+    min-width: 0;
+}
+
+.cart-item__name,
+.cart-item__price {
+    margin: 0;
+}
+
+.cart-item__name {
+    font-size: $font-size-h3;
+    font-weight: normal;
+}
+
+.cart-item__remove {
+    flex-shrink: 0;
+}
