@@ -11,3 +11,22 @@
 .cart-page__count {
     margin-bottom: $space-32;
 }
+
+.cart-page__content {
+    display: grid;
+    gap: $space-48;
+    align-items: start;
+
+    @include desktop {
+        grid-template-columns: rem(450) 1fr;
+    }
+}
+
+.cart-page__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-40;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}

@@ -1,4 +1,15 @@
 <app-back-link class="cart-page__back" />
 <h1 class="cart-page__title">Cesta de la compra</h1>
 <h2 class="cart-page__count"> 4 productos en la cesta</h2>
-<app-cart-summary />
+
+<div class="cart-page__content">
+    <app-cart-summary></app-cart-summary>
+
+    <ul class="cart-page__list">
+        @for (product of cartProducts(); track product.id) {
+            <li>
+                <app-cart-item [product]="product"></app-cart-item>
+            </li>
+        }
+    </ul>
+</div>
