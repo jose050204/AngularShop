@@ -9,7 +9,8 @@
         @for (line of cart.lines(); track line.product.id) {
             <li>
                 <app-cart-item 
-                [product]="line.product" 
+                [product]="line.product"
+                [quantity]="line.quantity"
                 (remove)="removeProduct(line.product.id)">
                 </app-cart-item>
             </li>

@@ -9,5 +9,6 @@ import { Product } from '../../../models/product.model';
 })
 export class CartItem {
   readonly product = input.required<Product>();
+  readonly quantity = input(1);
   readonly remove = output<void>();
 }
