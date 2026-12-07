@@ -1,6 +1,6 @@
 <form class="cart-summary" (submit)="$event.preventDefault()">
-    <p class="cart-summary__text">7 productos seleccionados</p>
-    <p class="cart-summary__total">Precio total 33€ (con IVA)</p>
+    <p class="cart-summary__text">{{ cart.unitsCount()}} productos seleccionados</p>
+    <p class="cart-summary__total">Precio total {{ cart.totalPrice() }}€ (con IVA)</p>
 
     <div class="cart-summary__field">
         <label for="email">Email</label>

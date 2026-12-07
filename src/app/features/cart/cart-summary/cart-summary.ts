@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Cart } from '../../../core/services/cart';
 
 @Component({
   imports: [],
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './cart-summary.scss',
   templateUrl: './cart-summary.html',
 })
-export class CartSummary {}
+export class CartSummary {
+  protected readonly cart = inject(Cart)
+}
