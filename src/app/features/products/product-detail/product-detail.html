@@ -1,5 +1,25 @@
 @if (product(); as item) {
-    <h1>{{ item.name }}</h1>
+    <app-back-link class="product-detail__back" />
+    <h1 class="product-detail__title">{{ item.name }}</h1>
+
+    <div class="product-detail__content">
+        <div class="product-detail__media">
+            <img class="product-detail__image" [src]="item.image" [alt]="item.name" />
+        </div>
+
+        <div class="product-detail__info">
+            <button
+            class="button button--brown"
+            type="button"
+            (click)="addToCart(item)"
+            >
+                Añadir a la cesta
+            </button>
+            <p class="product-detail__description">{{ item.description }}</p>
+            <p class="product-detail__price">{{ item.price }}€ (con IVA)</p>
+        </div>
+    </div>
 }@else {
+    <app-back-link class="product-detail__back"></app-back-link>
     <p>Producto no encontrado</p>
 }

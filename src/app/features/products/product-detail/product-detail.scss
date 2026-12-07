@@ -1,0 +1,50 @@
+@use '../../../../styles/abstracts' as *;
+
+.product-detail__back {
+    margin-bottom: $space-32;
+}
+
+.product-detail__title {
+    margin-bottom: $space-32;
+}
+
+.product-detail__content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-16;
+
+    @include tablet {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+.product-detail__media {
+    display: flex;
+    justify-content: center;
+    height: rem(280);
+    border: $border-width-1 solid $color-brown;
+    border-radius: $border-radius-4;
+
+    @include tablet {
+        flex: 0 0 rem(280);
+        width: rem(280);
+    }
+}
+
+.product-detail__image {
+    height: 100%;
+    width: auto;
+}
+
+.product-detail__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $space-16;
+}
+
+.product-detail__description,
+.product-detail__price {
+    margin: 0;
+}
