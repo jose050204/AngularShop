@@ -4,6 +4,7 @@ import { CartSummary } from '../cart-summary/cart-summary';
 import { CartItem } from '../cart-item/cart-item';
 import { Products } from '../../../core/services/products';
 import { Product } from '../../../models/product.model';
+import { Cart } from '../../../core/services/cart';
 
 @Component({
   imports: [BackLink, CartSummary, CartItem],
@@ -12,10 +13,9 @@ import { Product } from '../../../models/product.model';
   templateUrl: './cart-page.html',
 })
 export class CartPage {
-  private readonly productsService = inject(Products)
+  protected readonly cart = inject(Cart)
 
-  //Provisional
-  readonly cartProducts = computed<Product[]>(() => {
-    return this.productsService.products().filter(product => [1,3,4,6].includes(product.id))
-  })
+  removeProduct(productId: number) {
+    this.cart.remove(productId)
+  }
 }
